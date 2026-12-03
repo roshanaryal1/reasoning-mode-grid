@@ -20,7 +20,7 @@ instruction from the repository owner overrides both.
 | Test (Python) | `pytest -q` |
 | make check | `make check` |
 | make test | `make test` |
-| Markdown | `npx -y markdownlint-cli "**/*.md" --ignore node_modules` |
+| Markdown (only the files you changed) | `npx -y markdownlint-cli --disable MD013 -- FILE.md` |
 
 ## Making changes
 
