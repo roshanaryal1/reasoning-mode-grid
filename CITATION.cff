@@ -12,6 +12,7 @@ type: software
 authors:
   - family-names: Aryal
     given-names: Roshan
+    orcid: "https://orcid.org/0009-0001-4758-4977"
     email: roshanaryaal@gmail.com
     affiliation: "Independent Researcher, Auckland, New Zealand"
 repository-code: "https://github.com/roshanaryal1/reasoning-mode-grid"
